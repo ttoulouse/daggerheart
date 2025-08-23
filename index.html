@@ -18,8 +18,11 @@
   </div>
   <form id="sheet">
     <label>Name <input type="text" id="name" /></label>
+    <label>Pronouns <input type="text" id="pronouns" /></label>
+    <label>Calling <input type="text" id="calling" /></label>
     <label>Ancestry <input type="text" id="ancestry" /></label>
     <label>Class <input type="text" id="class" /></label>
+    <label>Subclass <input type="text" id="subclass" /></label>
     <label>Level <input type="number" id="level" min="1" max="20" /></label>
     <fieldset>
       <legend>Attributes</legend>
@@ -46,8 +49,11 @@
       const c = await res.json();
       currentId = c.id;
       document.getElementById('name').value = c.name || '';
+      document.getElementById('pronouns').value = c.pronouns || '';
+      document.getElementById('calling').value = c.calling || '';
       document.getElementById('ancestry').value = c.ancestry || '';
       document.getElementById('class').value = c.class || '';
+      document.getElementById('subclass').value = c.subclass || '';
       document.getElementById('level').value = c.level || '';
       document.getElementById('str').value = c.str || '';
       document.getElementById('agi').value = c.agi || '';
@@ -59,8 +65,11 @@
       const character = {
         id: currentId,
         name: document.getElementById('name').value,
+        pronouns: document.getElementById('pronouns').value,
+        calling: document.getElementById('calling').value,
         ancestry: document.getElementById('ancestry').value,
         class: document.getElementById('class').value,
+        subclass: document.getElementById('subclass').value,
         level: document.getElementById('level').value,
         str: document.getElementById('str').value,
         agi: document.getElementById('agi').value,
