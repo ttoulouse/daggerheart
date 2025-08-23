@@ -1,0 +1,13 @@
+{
+  "name": "daggerheart",
+  "version": "1.0.0",
+  "description": "Web-based Daggerheart character creator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo 'No tests defined'"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
